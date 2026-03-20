@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daryeel Shop</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+<!-- ===== NAVBAR ===== -->
+<div class="navbar">
+  <div class="logo">
+    <<img src="images/a_logo_for_daryeel_shop_a_home_and_fitness_store.png" alt="Daryeel Shop Logo">
+    <div>
+      <h2>Daryeel Shop</h2>
+      <p class="slogan">Your Home & Fitness Partner</p>
+    </div>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#" onclick="filterProducts('home appliances')">Home Appliances</a>
+    <a href="#" onclick="filterProducts('fitness')">Fitness</a>
+    <a href="cart.html" class="floating-cart">
+      🛒 Cart (<span id="cart-count">0</span>)
+    </a>
+  </div>
+</div>
+
+<!-- ===== SEARCH ===== -->
+<div class="search-container">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="🔍 Search products..." 
+    onkeyup="searchProducts()" 
+    class="search-bar">
+  <div id="suggestions"></div>
+</div>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Daryeel Shop</h1>
+    <p>Your Home & Fitness Partner</p>
+    <a href="#products" class="shop-btn">🛍 Shop Now</a>
+  </div>
+</section>
+
+<!-- ===== CATEGORY BUTTONS ===== -->
+<div class="buttons">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('home appliances')">Home Appliances</button>
+  <button onclick="filterProducts('fitness')">Fitness</button>
+</div>
+
+<!-- ===== PRODUCTS GRID ===== -->
+<div id="products"></div>
+
+<!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+<a href="https://wa.me/254759225519?text=Hi%20I%20want%20to%20buy%20a%20product" class="whatsapp">WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>

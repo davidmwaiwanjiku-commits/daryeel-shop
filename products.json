@@ -1,0 +1,58 @@
+[
+  {
+    "id":1,
+    "name":"SILVER CREST original German tecnology",
+    "price":4500,
+    "category":"home appliances",
+    "image":"images/hero.jpg"
+  },
+  {
+    "id":2,
+    "name":"SHOE RACK with hanger",
+    "price":1500,
+    "category":"home appliances",
+    "image":"images/shoerack.jpg"
+  },
+  {
+    "id":3,
+    "name":"50kg dumbbells",
+    "price":11500,
+    "category":"fitness",
+    "image":"images/50kg dumbbells.jpg"
+  },
+  {
+    "id":4,
+    "name":"YOGA MART with carrying strap and cushioned support",
+    "price":1100,
+    "category":"fitness",
+    "image":"images/yogamat.jpg"
+  },
+  {
+  "id":5,
+  "name":"NON STICK FLYING PAN 28cm cystal diamond",
+  "price":1999,
+  "category":"home appliances",
+  "image":"images/nonstickyflyingpan.jpg"
+  },
+  {
+    "id":6,
+    "name":"MINI STEPPER for legs,glutes and arms",
+    "price":5500,
+    "category":"fitness",
+    "image":"images/ministepper.jpg"
+  },
+  {
+    "id":7,
+    "name":"TRIPPLE LENS solar 4g camera",
+    "price":8500,
+    "category":"home appliances",
+    "image":"images/tripplelenscamera.jpg"
+  },
+  {
+    "id":8,
+    "name":"VEGATABLE RACK",
+    "price":1300,
+    "category":"home appliances",
+    "image":"images/vegetablerack1.jpg"
+  }
+]
